@@ -1,7 +1,5 @@
 # DyM Stickers
 
-# DyM Stickers
-
 Sitio web desarrollado para **DyM Stickers**, un emprendimiento dedicado a la creación de stickers personalizados, tarjetería y papelería para emprendimientos, regalos, eventos y proyectos creativos.
 
 Este proyecto fue realizado como parte de la **entrega final del curso Front End JS de Talento Tech**.
