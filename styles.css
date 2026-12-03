@@ -1,6 +1,6 @@
 /* =========================================================
    DyM Stickers - styles.css
-   Proyecto Front End JS - Talento Tech
+   Pre entrega Front End JS - Talento Tech
    ========================================================= */
 
 /* ---------- RESETEO BÁSICO ---------- */
@@ -486,4 +486,23 @@ ul {
     .footer__contenido {
         flex-direction: column;
     }
+}
+
+/* ESPACIADO DEL CONTENIDO DE LAS TARJETAS */
+
+.producto-info {
+    padding: 10px 15px 15px;
+}
+
+/* ESTILO DE LOS BOTONES */
+
+.producto-info button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e9a6c9;
+    color: #333;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
 }
