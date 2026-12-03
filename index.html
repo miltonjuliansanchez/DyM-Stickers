@@ -29,6 +29,7 @@
                     <li><a href="#productos">Productos</a></li>
                     <li><a href="#resenas">Reseñas</a></li>
                     <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#carrito">Carrito</a></li>
                 </ul>
             </nav>
         </div>
@@ -63,32 +64,41 @@
                 </p>
             </div>
 
-            <div class="productos">
+            <div class="productos" id="lista-productos">
 
                 <article class="producto">
                     <img src="img/stickerspersonal.jpeg" alt="Stickers personalizados">
                     <div class="producto__contenido">
                         <h3>Stickers personalizados</h3>
                         <p>Venta individual o por cantidad.</p>
-                        <a href="#contacto">Consultar</a>
+                        <p class="producto__precio">$3000</p>     <!---Agrego precio al producto-->
+                        <button class="agregar-carrito" data-id="1" type="button">
+                            Agregar al carrito
+                        </button>
                     </div>
                 </article>
 
                 <article class="producto">
-                    <img src="img/tarjetas.jpeg" alt="Stickers para emprendimientos">
+                    <img src="img/tarjetas.jpeg" alt="Tarjetería en general">
                     <div class="producto__contenido">
                         <h3>Tarjetería en general</h3>
                         <p>Una forma creativa de acompañar tus productos.</p>
-                        <a href="#contacto">Consultar</a>
+                        <p class="producto__precio">$2500</p>
+                        <button class="agregar-carrito" data-id="2" type="button">
+                            Agregar al carrito
+                        </button>
                     </div>
                 </article>
 
                 <article class="producto">
-                    <img src="img/holograficos.jpeg" alt="Planchas de stickers">
+                    <img src="img/holograficos.jpeg" alt="Stickers holográficos">
                     <div class="producto__contenido">
                         <h3>Stickers Holográficos</h3>
                         <p>Varios diseños resistentes al agua, para todos los usos.</p>
-                        <a href="#contacto">Consultar</a>
+                        <p class="producto__precio">$7000</p>
+                        <button class="agregar-carrito" data-id="3" type="button">
+                            Agregar al carrito
+                        </button>
                     </div>
                 </article>
 
@@ -97,11 +107,29 @@
                     <div class="producto__contenido">
                         <h3>Stickers para regalos</h3>
                         <p>Opciones personalizadas para cumpleaños, eventos y ocasiones especiales.</p>
-                        <a href="#contacto">Consultar</a>
+                        <p class="producto__precio">$3000</p>
+                        <button class="agregar-carrito" data-id="4" type="button">
+                            Agregar al carrito
+                        </button>
                     </div>
                 </article>
 
             </div>
+        </section>
+
+        <!-- CARRITO DE COMPRAS -->
+        <section class="seccion" id="carrito">
+            <div class="seccion__encabezado">
+                <p class="seccion__etiqueta">TUS COMPRAS</p>
+                <h2>Mi carrito</h2>
+                <p>Productos agregados: <span id="contador-carrito">0</span></p>
+            </div>
+
+            <div id="carrito-contenido" aria-live="polite">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <p>Total: $<span id="total-carrito">0</span></p>
         </section>
 
         <!-- PRESENTACIÓN / MULTIMEDIA -->
@@ -211,6 +239,7 @@
                     <li><a href="#productos">Productos</a></li>
                     <li><a href="#resenas">Reseñas</a></li>
                     <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#carrito">Carrito</a></li>
                 </ul>
             </div>
         </div>
@@ -219,6 +248,8 @@
             <p>&copy; 2026 DyM Stickers. Todos los derechos reservados.</p>
         </div>
     </footer>
+
+    <script src="script.js" defer></script>
 
 </body>
 </html>
