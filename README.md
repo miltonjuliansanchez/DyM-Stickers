@@ -125,9 +125,8 @@ DyM-Stickers/
 
 1. Clonar el repositorio:
 
-```bash
-git clone URL_DEL_REPOSITORIO
-```
+   ```bash
+   git clone https://github.com/miltonjuliansanchez/DyM-Stickers.git
 
 2. Ingresar a la carpeta del proyecto:
 
